@@ -16,11 +16,7 @@ print('a')
 
 ## Output
 
-
-```text
-T
-a
-```
+![Output](./outputs/character_literals.png)
 
 ## Result
 

@@ -30,12 +30,7 @@ print("d:", d)
 
 ## Output
 
-```text
-a is False
-b is True
-c: 2
-d: 9
-```
+![Output](./outputs/boolean_expression.png)
 
 ## Result
 

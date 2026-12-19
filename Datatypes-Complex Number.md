@@ -26,14 +26,7 @@ print("Imaginary part:", x.imag)
 
 ## Output
 
-
-```text
-Enter the real part: 3
-Enter the imaginary part: 4
-Complex number: (3+4j)
-Real part: 3.0
-Imaginary part: 4.0
-```
+![Output](./outputs/complex_number.png)
 
 ## Result
 

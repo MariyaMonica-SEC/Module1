@@ -17,11 +17,7 @@ print(men_stepped_on_the_moon)
 
 ## Output
 
-
-```text
-Enter a string: Neil Armstrong
-Neil Armstrong
-```
+![Output](./outputs/string_literals.png)
 
 ## Result
 

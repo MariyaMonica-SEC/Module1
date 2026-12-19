@@ -24,11 +24,7 @@ else:
 
 ## Output
 
-
-```text
-Enter a number: 4
-EVEN
-```
+![Output](./outputs/even_or_odd.png)
 
 ## Result
 
